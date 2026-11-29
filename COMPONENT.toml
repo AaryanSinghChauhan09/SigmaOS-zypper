@@ -7,9 +7,9 @@ kind = "package_manager"
 format = "zypper-pkg"
 version = "1.0.0"
 tier = 1
-stability = "scaffold"
+stability = "active"
 language = "bash"
-description = "openSUSE / SUSE zypper wrapper for SigmaOS. Delegates to the system's zypper while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Reads /etc/os-release to select the correct SUSE repository."
+description = "openSUSE / SUSE zypper wrapper for SigmaOS. Delegates to the system's zypper while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Reads /etc/os-release to select the correct SUSE repository.""
 upstream = []
 
 [contract]
@@ -18,7 +18,7 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
-test_evidence = "zypper install -y <pkg> works on an openSUSE test VM"
-next_milestone = "Add repository priority configuration and integrate with sigmaos‑resolve"
+test_evidence = "Wrapper script runs without errors on a SigmaOS test VM"
+next_milestone = "Add mirror selection UI and integrate with sigmaos-resolve"
 
 # ---
