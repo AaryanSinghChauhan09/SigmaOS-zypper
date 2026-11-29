@@ -62,7 +62,7 @@ case "$ACTION" in
     ;;
   update)
     info "Updating system"
-    zypper update || { err "zypper update failed"; exit 1; }
+    zypper refresh && zypper update || { err "zypper update failed"; exit 1; }
     success "System updated"
     ;;
   help|--help|-h)
