@@ -20,6 +20,27 @@ sigmaos-zypper search <query>
 
 # Update system
 sigmaos-zypper update
+
+# Show package info
+sigmaos-zypper info <package>
+
+# List installed packages
+sigmaos-zypper list [query]
+
+# Check system consistency
+sigmaos-zypper check [package]
+
+# List package files
+sigmaos-zypper files <package>
+
+# Clean package cache
+sigmaos-zypper clean
+
+# Upgrade system
+sigmaos-zypper upgrade
+
+# Apply security patches
+sigmaos-zypper patch
 ```
 
 ## Component Metadata
