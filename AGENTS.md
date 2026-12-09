@@ -26,3 +26,7 @@ cargo fmt
 - Docs live in the GitHub Wiki; keep `docs/` minimal staging content.
 - Follow SOLID, DRY, KISS, YAGNI; fail-fast errors; secure defaults.
 - Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+
+## Component status
+
+See `STATUS.md` for live working/connection status and inspiration-derived agent rules.
