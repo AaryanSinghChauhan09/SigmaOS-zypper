@@ -27,6 +27,10 @@ success() { echo -e "${GREEN}[zypper]${RESET} $*"; }
 warn()    { echo -e "${YELLOW}[zypper]${RESET} $*"; }
 err()     { echo -e "${RED}[zypper]${RESET} $*" >&2; }
 
+case "${1:-help}" in
+  help|--help|-h|"") sed -n '2,20p' "$0"; exit 0 ;;
+esac
+
 if ! command -v zypper >/dev/null 2>&1; then
   err "zypper not found. Is this a openSUSE system?"
   exit 1
