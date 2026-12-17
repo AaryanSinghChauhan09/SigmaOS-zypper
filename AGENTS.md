@@ -30,3 +30,7 @@ cargo fmt
 ## Component status
 
 See `STATUS.md` for live working/connection status and inspiration-derived agent rules.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-zypper-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
