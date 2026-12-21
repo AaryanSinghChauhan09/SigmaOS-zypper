@@ -1,6 +1,6 @@
 # SigmaOS-zypper Component Wiki
 
-openSUSE / SUSE zypper wrapper for SigmaOS. Delegates to the system's zypper while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Reads /etc/os-release to select the correct SUSE repository.
+openSUSE / SUSE zypper wrapper for SigmaOS. Delegates to the system's zypper while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Reads /etc/os-release to select the correct SUSE repository
 
 ## Overview
 
