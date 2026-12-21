@@ -36,3 +36,16 @@ Fleet rules still apply (see `AGENTS.md`): single `main`, `#![forbid(unsafe_code
 where applicable, no stubs, GPL-3.0-or-later, AAA tests, fail-fast, secrets via
 env/secret manager only. Update this file when maturity, contract, or
 interconnect state changes.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Stable`
+- **Next milestone:** Integration with sigmaos-pm dispatcher
+- **Test evidence:** Wrapper scripts tested on target distro
+- Declared next milestone: Integration with sigmaos-pm dispatcher
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
