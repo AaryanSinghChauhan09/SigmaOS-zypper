@@ -4,7 +4,7 @@ openSUSE / SUSE zypper wrapper for SigmaOS. Delegates to the system's zypper whi
 
 ## Overview
 
-`SigmaOS-zypper` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-zypper` — openSUSE / SUSE zypper wrapper for SigmaOS. Delegates to the system's zypper while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Reads /etc/os-release to select the correct SUSE repository. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
