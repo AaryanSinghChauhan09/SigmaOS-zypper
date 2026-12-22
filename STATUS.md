@@ -22,7 +22,7 @@
 
 ## Connection status (interconnect)
 
-- **Provides:** `package_manager`
+- **Provides:** package_manager
 - **Depends on:**
 - —
 - **`tools-sigmaos.sh`:** present (v2.1 interconnect)
