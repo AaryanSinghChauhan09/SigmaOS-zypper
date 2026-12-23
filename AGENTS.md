@@ -35,3 +35,4 @@ See `STATUS.md` for live working/connection status and inspiration-derived agent
 - Read `.agents/skills/sigmaos-zypper-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
 - Also load `~/.agents/skills/sigmaos-universal-component-maintenance/SKILL.md` (universal rules for all SigmaOS repos).
 - Also load `~/.agents/skills/sigmaos-package-management-maintenance/SKILL.md` (domain-specific rules).
+- Also load `.agents/skills/sigmaos-debian-mint-parity/SKILL.md`, `.agents/skills/sigmaos-testing-and-verification/SKILL.md`, and `.agents/skills/sigmaos-docs-wiki-and-security/SKILL.md`.
