@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-zypper"
+name = "SigmaOS-zypper"
 kind = "package_manager"
 version = "1.0.0"
 format = "zypper-pkg"
